@@ -1,0 +1,8 @@
+{
+  "name": "Managing commute hours",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Time management and daily activities",
+  "private": true,
+  "license": "MIT"
+}
